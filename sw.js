@@ -1,5 +1,5 @@
 // Keeps the whole game on the phone, so that it opens with no signal.
-const version = '53ef9d3b35c9', store = 'cricket-' + version
+const version = 'cf2a0bbf080a', store = 'cricket-' + version
 const files = ['./', 'index.html', 'app.css', 'app.js', 'system.js', 'store.js', 'game.wasm.gz', 'manifest.webmanifest', 'icon.png',
   'data/teams.json', 'data/grounds.json', 'data/world.json',
   'fonts/Barlow-400.ttf', 'fonts/Barlow-500.ttf', 'fonts/Barlow-600.ttf', 'fonts/BarlowSemiCondensed-600.ttf', 'fonts/BarlowSemiCondensed-700.ttf']
