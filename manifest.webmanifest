@@ -1,0 +1,1 @@
+{"name": "Cricket Manager", "short_name": "Cricket", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#1b2420", "theme_color": "#1b2420", "icons": [{"src": "icon.png", "sizes": "1024x1024", "type": "image/png"}]}
